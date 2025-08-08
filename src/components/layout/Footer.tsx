@@ -1,8 +1,12 @@
+
+"use client";
+
 import Link from "next/link";
 import { Twitter, Facebook, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
+import React, { useEffect, useState } from "react";
 
 const TermsOfServiceContent = () => (
     <div className="space-y-6 text-muted-foreground">
@@ -55,16 +59,20 @@ const PrivacyPolicyContent = () => (
 
       <h2 className="text-2xl font-headline font-semibold text-foreground pt-4">5. Your Choices</h2>
       <p>You may update, correct or delete information about you at any time by logging into your online account or emailing us. If you wish to delete or deactivate your account, please email us, but note that we may retain certain information as required by law or for legitimate business purposes.</p>
-
-      <h2 className="text-2xl font-headline font-semibold text-foreground pt-4">6. Changes to This Policy</h2>
-      <p>We may change this Privacy Policy from time to time. If we make changes, we will notify you by revising the date at the top of the policy and, in some cases, we may provide you with additional notice (such as adding a statement to our homepage or sending you a notification).</p>
-      
-      <h2 className="text-2xl font-headline font-semibold text-foreground pt-4">7. Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, please contact us.</p>
     </div>
 );
 
 export function Footer() {
+  const [isClient, setIsClient] = useState(false)
+
+  useEffect(() => {
+    setIsClient(true)
+  }, [])
+
+  if (!isClient) {
+    return null
+  }
+  
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="container py-12">
