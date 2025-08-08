@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Apartmento Deluxe Showcase",
   description: "Exquisite furniture for the discerning homeowner.",
   icons: {
-    icon: "/file_00000000031861f8a766e71ab147eb79",
+    icon: "/file_00000000031861f8a766e71ab147eb79.png",
   },
 };
 
