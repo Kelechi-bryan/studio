@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -28,31 +29,31 @@ export function ProductCard({ product }: ProductCardProps) {
   };
 
   return (
-    <Card className="flex flex-col overflow-hidden h-full">
+    <Card className="group flex flex-col overflow-hidden h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
       <CardHeader className="p-0">
         <Link href={`/products/${product.id}`}>
-          <div className="aspect-video relative">
+          <div className="aspect-[4/3] relative overflow-hidden">
             <Image 
               src={product.image}
               alt={product.name}
               fill
-              className="object-cover"
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
               data-ai-hint={product['data-ai-hint']}
             />
           </div>
         </Link>
       </CardHeader>
       <CardContent className="p-4 flex-grow">
-        <CardTitle className="text-lg font-headline hover:text-primary transition-colors">
+        <CardTitle className="text-lg font-headline group-hover:text-primary transition-colors">
           <Link href={`/products/${product.id}`}>{product.name}</Link>
         </CardTitle>
         <p className="text-sm text-muted-foreground mt-1">{product.category}</p>
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-between items-center">
         <p className="text-lg font-semibold text-primary">${product.price.toFixed(2)}</p>
-        <Button onClick={handleAddToCart} size="icon" variant="outline">
-          <ShoppingCart className="h-4 w-4" />
-          <span className="sr-only">Add to Cart</span>
+        <Button onClick={handleAddToCart} size="sm" variant="outline">
+          <ShoppingCart className="h-4 w-4 mr-2" />
+          Add to Cart
         </Button>
       </CardFooter>
     </Card>
