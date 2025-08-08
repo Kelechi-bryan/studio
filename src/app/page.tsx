@@ -32,7 +32,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
-        <Image src="https://placehold.co/1920x1080.png" alt="Elegant living room" data-ai-hint="elegant living room" fill className="object-cover -z-10" />
+        <Image src="/file_00000000031861f8a766e71ab147eb79.png" alt="Elegant living room" fill className="object-cover -z-10" />
         <div className="absolute inset-0 bg-black/50 -z-10" />
         <div className="container px-4">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold !leading-tight tracking-tight">
