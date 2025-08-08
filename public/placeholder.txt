@@ -1,0 +1,3 @@
+This file is a placeholder to create the public directory. You can delete it.
+
+Please upload your favicon (e.g., favicon.ico) to this 'public' folder.
